@@ -1129,12 +1129,13 @@
           {%- assign qualifier = block.settings.bundle_gwp_product_qualifier -%}
           {%- assign reward = block.settings.bundle_gwp_product_reward -%}
           {% if qualifier != blank and reward != blank %}
-            {%- assign reward_variant = reward.variants | where: "available", true | first -%}
+            {%- assign reward_variant = reward.variants | where: "available", true | first | default: reward.variants.first -%}
             {% if reward_variant != blank %}
               bundles.push({
                 qualifierProductId: {{ qualifier.id }},
                 rewardProductId: {{ reward.id }},
-                rewardVariantId: {{ reward_variant.id }}
+                rewardVariantId: {{ reward_variant.id }},
+                rewardAvailable: {{ reward_variant.available | json }}
               })
             {% endif %}
           {% endif %}
@@ -1142,17 +1143,28 @@
 
         if (!bundles.length) return
 
-        const pendingBundleRewards = new Set()
+        let updatingBundleRewards = false
+        let bundleRewardsUpdateRequested = false
 
-        document.addEventListener('cart:updated', () => {
-          fetch(window.Shopify.routes.root + 'cart.js')
-            .then((r) => r.json())
-            .then((cart) => {
-              const cartItems = cart.items || []
+        document.addEventListener('cart:updated', async (event) => {
+          bundleRewardsUpdateRequested = true
+          if (updatingBundleRewards) return
+          updatingBundleRewards = true
 
-              // Group bundles by reward product so shared rewards (e.g. GWP C used by
-              // both Bundle 3 and Bundle 4) accumulate their qualifier quantities before
-              // comparing against what is already in the cart.
+          try {
+            // The PDP update already supplies the confirmed cart; do not replace it with a cached GET.
+            let cart = event.detail && event.detail.cart
+            while (bundleRewardsUpdateRequested) {
+              bundleRewardsUpdateRequested = false
+              if (!cart) {
+                const cartResponse = await fetch(window.Shopify.routes.root + 'cart.js', { cache: 'no-store' })
+                if (!cartResponse.ok) throw new Error('Unable to load cart for bundle rewards')
+                cart = await cartResponse.json()
+              }
+              const cartItems = cart.items
+              cart = null
+
+              // Shared rewards combine the quantities of all qualifying items.
               const rewardMap = new Map()
               for (const bundle of bundles) {
                 const qualifierQty = cartItems
@@ -1160,26 +1172,56 @@
                   .reduce((sum, i) => sum + i.quantity, 0)
 
                 if (!rewardMap.has(bundle.rewardProductId)) {
-                  rewardMap.set(bundle.rewardProductId, { rewardVariantId: bundle.rewardVariantId, totalNeeded: 0 })
+                  rewardMap.set(bundle.rewardProductId, {
+                    rewardVariantId: bundle.rewardVariantId,
+                    rewardAvailable: bundle.rewardAvailable,
+                    totalNeeded: 0
+                  })
                 }
                 rewardMap.get(bundle.rewardProductId).totalNeeded += qualifierQty
               }
 
-              for (const [rewardProductId, { rewardVariantId, totalNeeded }] of rewardMap) {
-                if (pendingBundleRewards.has(rewardVariantId)) continue
+              const updates = {}
+              const itemsToAdd = []
 
-                const rewardQty = cartItems
-                  .filter((i) => i.product_id === rewardProductId)
-                  .reduce((sum, i) => sum + i.quantity, 0)
+              for (const [rewardProductId, { rewardVariantId, rewardAvailable, totalNeeded }] of rewardMap) {
+                const rewardItems = cartItems.filter((i) => i.product_id === rewardProductId)
+                const rewardQty = rewardItems.reduce((sum, i) => sum + i.quantity, 0)
                 const qtyToAdd = totalNeeded - rewardQty
 
-                if (qtyToAdd > 0) {
-                  pendingBundleRewards.add(rewardVariantId)
-                  addToCart({ items: [{ id: rewardVariantId, quantity: qtyToAdd }] })
-                  setTimeout(() => pendingBundleRewards.delete(rewardVariantId), 3000)
+                if (qtyToAdd < 0) {
+                  let remainingRewardQty = totalNeeded
+                  rewardItems.forEach((item) => {
+                    const quantity = Math.min(item.quantity, remainingRewardQty)
+                    if (quantity !== item.quantity) updates[item.key] = quantity
+                    remainingRewardQty -= quantity
+                  })
+                } else if (qtyToAdd > 0 && rewardAvailable) {
+                  itemsToAdd.push({ id: rewardVariantId, quantity: qtyToAdd })
                 }
               }
-            })
+
+              const reducingRewards = Object.keys(updates).length > 0
+              if (!reducingRewards && !itemsToAdd.length) continue
+              const response = await fetch(window.Shopify.routes.root + (reducingRewards ? 'cart/update.js' : 'cart/add.js'), {
+                ...fetchConfig(),
+                body: JSON.stringify({
+                  ...(reducingRewards ? { updates } : { items: itemsToAdd }),
+                  sections: 'cart-drawer,cart-icon-bubble,main-cart-items,main-cart-footer,header'
+                })
+              })
+              const result = await response.json()
+              if (!response.ok || result.status) {
+                throw new Error(result.description || result.message || 'Unable to update bundle rewards')
+              }
+              bundleRewardsUpdateRequested = true
+              cartUpdate(result)
+            }
+          } catch (error) {
+            console.error('Error updating bundle rewards:', error)
+          } finally {
+            updatingBundleRewards = false
+          }
         })
       })()
     </script>
@@ -1521,7 +1563,7 @@
           {
             "type": "header",
             "content": "Bundle GWP Settings",
-            "info": "Please ensure that if the products that are selected are NOT $0, there is an active automatic discount that makes these items free when the bundle conditions are met. Also, if there is no stock for the given free product with the bundle item, it will not auto add."
+            "info": "Reward quantities stay in sync at one gift per qualifying item. Bundles sharing the same reward combine their qualifying quantities. Gifts are reduced or removed when qualifying items are reduced or removed. Please ensure that if the products that are selected are NOT $0, there is an active automatic discount that makes these items free when the bundle conditions are met. Also, if there is no stock for the given free product with the bundle item, it will not auto add."
           },
           {
             "type": "product",

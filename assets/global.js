@@ -1414,7 +1414,21 @@ const klaviyoBISsubmit = (form) => {
 
 function checkOrderProtection() {
 
-  const initialJson = JSON.parse(document.querySelector('.drawer__items').getAttribute('data-json'))
+  const drawerItems = document.querySelector('.drawer__items')
+  if (!drawerItems) {
+    const cartDrawer = document.getElementById('cart-drawer')
+    if (!cartDrawer) return
+
+    const observer = new MutationObserver(() => {
+      if (!cartDrawer.querySelector('.drawer__items')) return
+      observer.disconnect()
+      checkOrderProtection()
+    })
+    observer.observe(cartDrawer, { childList: true, subtree: true })
+    return
+  }
+
+  const initialJson = JSON.parse(drawerItems.getAttribute('data-json'))
 
   if(!initialJson) return
 
