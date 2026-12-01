@@ -133,6 +133,15 @@
       "announcement-bar": {
         "type": "announcement-bar",
         "blocks": {
+          "announcement_EaDDNq": {
+            "type": "announcement",
+            "settings": {
+              "text": "<p>Holiday Collection</p>",
+              "text_color": "#ffffff",
+              "background_color": "#000000",
+              "link": "shopify://pages/current-season"
+            }
+          },
           "announcement_w4ErHD": {
             "type": "announcement",
             "disabled": true,
@@ -183,6 +192,7 @@
           }
         },
         "block_order": [
+          "announcement_EaDDNq",
           "announcement_w4ErHD",
           "announcement_gtphpC",
           "announcement_edD7m4",
