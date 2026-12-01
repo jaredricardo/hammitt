@@ -176,8 +176,31 @@
     "store_events_new_nyqkLU": {
       "type": "store-events-new",
       "blocks": {
+        "event_m4QgtL": {
+          "type": "event",
+          "settings": {
+            "image": "shopify://shop_images/Hammitt_Happy_Hour-_1_1.jpg",
+            "event_name": "Happy Hour at Hammitt",
+            "date": "December 4, 2026",
+            "time": "3PM - 6PM",
+            "event_tags": "Carmel,Newport Beach,Scottsdale,Chicago,Manhattan Beach,La Jolla",
+            "description": "Join us every Friday this month for Happy Hour at Hammitt—an evening especially for sipping and shopping new arrivals, alongside exclusive finds."
+          }
+        },
+        "event_8mrcq7": {
+          "type": "event",
+          "settings": {
+            "image": "shopify://shop_images/Woman_holding_champagne_glass_72771_Nano_Banana_2.png",
+            "event_name": "Holiday Spritz & Shop",
+            "date": "December 6, 2026",
+            "time": "",
+            "event_tags": "Carmel,Newport Beach,Scottsdale,Chicago,Manhattan Beach,La Jolla",
+            "description": "Join us this Sunday and enjoy a complimentary holiday spritz while you shop new holiday arrivals and exclusive finds."
+          }
+        },
         "event_K7eRVt": {
           "type": "event",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Woman_showing_neutral_manicure_08164_Nano_Banana_2.png",
             "event_name": "Coffee Carts",
@@ -187,19 +210,9 @@
             "description": "Enjoy complimentary lattes, matcha, and chai from local coffee favorites while you shop."
           }
         },
-        "event_m4QgtL": {
-          "type": "event",
-          "settings": {
-            "image": "shopify://shop_images/Hammitt_Happy_Hour-_1_1.jpg",
-            "event_name": "Happy Hour at Hammitt",
-            "date": "November 27, 2026",
-            "time": "3PM - 6PM",
-            "event_tags": "Carmel,Newport Beach,Scottsdale,Chicago,Manhattan Beach,La Jolla",
-            "description": "Join us every Friday this month for Happy Hour at Hammitt—an evening especially for sipping and shopping new arrivals, alongside exclusive finds."
-          }
-        },
         "event_ycf97x": {
           "type": "event",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Woman_holding_champagne_glass_09529_Nano_Banana_2.png",
             "event_name": "Wine Tasting",
@@ -211,6 +224,7 @@
         },
         "event_nLefb3": {
           "type": "event",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/4x5_event_LP_assets_1.png",
             "event_name": "Leather Personalization",
@@ -218,17 +232,6 @@
             "time": "12PM - 4PM",
             "event_tags": "Newport Beach,Scottsdale,Chicago,Manhattan Beach,La Jolla",
             "description": "Enjoy a complimentary Metro cardholder, personalized by a local artist, with your purchase this Saturday."
-          }
-        },
-        "event_8mrcq7": {
-          "type": "event",
-          "settings": {
-            "image": "shopify://shop_images/Woman_holding_champagne_glass_72771_Nano_Banana_2.png",
-            "event_name": "Holiday Spritz & Shop",
-            "date": "November 29, 2026",
-            "time": "",
-            "event_tags": "Carmel,Newport Beach,Scottsdale,Chicago,Manhattan Beach,La Jolla",
-            "description": "Join us this Sunday and enjoy a complimentary holiday spritz while you shop new holiday arrivals and exclusive finds."
           }
         },
         "event_dWipLa": {
@@ -437,11 +440,11 @@
         }
       },
       "block_order": [
-        "event_K7eRVt",
         "event_m4QgtL",
+        "event_8mrcq7",
+        "event_K7eRVt",
         "event_ycf97x",
         "event_nLefb3",
-        "event_8mrcq7",
         "event_dWipLa",
         "event_fM33JR",
         "event_xztAhG",
