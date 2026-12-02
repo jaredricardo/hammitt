@@ -272,7 +272,7 @@
         {%- case block.type -%}
         {%- when 'heading' -%}
         <{{ section.settings.heading_html_tag }} class="h1 banner__heading image-banner_title" {{ block.shopify_attributes }}>
-            {% if block.settings.use_html %}
+            {% if block.settings.use_html != blank%}
               {{ block.settings.use_html }}
             {% else %}
               <span>{{ block.settings.heading | escape }}</span>
