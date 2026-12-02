@@ -53,6 +53,7 @@
     },
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
         "heading_html_tag": "h1",
         "hide_title": true,
@@ -63,30 +64,855 @@
         "padding_bottom_mobile": 0
       }
     },
-    "slider_collection_w9UPnP": {
+    "image_banner_3gmnXq": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_aKDJp4": {
+          "type": "heading",
+          "settings": {
+            "heading": "Coming Soon: Paula Clear",
+            "use_html": "",
+            "heading_size_mobile": 30,
+            "heading_size_tablet": 20,
+            "heading_size_desktop": 60
+          }
+        },
+        "text_MfYJiV": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_area_html_swap": "Be first to know when our luxe new clear bag launches. <div class=\"footer-container\">\n    <div class=\"klaviyo-form-RYjqPP\"></div>\n</div>",
+            "text_style": "body",
+            "text_size_mobile": 12,
+            "text_size_tablet": 14,
+            "text_size_desktop": 15
+          }
+        }
+      },
+      "block_order": [
+        "heading_aKDJp4",
+        "text_MfYJiV"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom_classes": "",
+        "custom_id": "",
+        "title": "",
+        "title_color": "",
+        "description": "",
+        "description_color": "",
+        "heading_html_tag": "h2",
+        "video_url": "",
+        "video_height": "16-9",
+        "video_url_mobile": "",
+        "mobile_video_height": "square",
+        "image": "shopify://shop_images/new-desktop-paula-banner-lp.gif",
+        "image_2": "shopify://shop_images/new-desktop-paula-banner-lp_7f971709-bbaf-40ec-b10a-81aa00fc026a_1.gif",
+        "image_link": "",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-left",
+        "desktop_content_alignment": "center",
+        "color_scheme": "dark",
+        "mobile_content_alignment": "center",
+        "color_scheme_mobile": "dark",
+        "show_text_below": true,
+        "full_width": true,
+        "cta_color_scheme": "dark",
+        "custom_content_spacing": false,
+        "content_padding_top": 0,
+        "content_padding_bottom": 0,
+        "content_padding_left": 0,
+        "content_padding_right": 0,
+        "content_padding_top_mobile": 0,
+        "content_padding_bottom_mobile": 0,
+        "content_padding_left_mobile": 0,
+        "content_padding_right_mobile": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 20,
+        "custom_class": ""
+      }
+    },
+    "rich_text_b8NrXi": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_xbYWFF": {
+          "type": "heading",
+          "settings": {
+            "heading_html_tag": "h2",
+            "heading": "WHILE YOU WAIT",
+            "heading_size": "h1"
+          }
+        },
+        "text_LGtBAY": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Explore some of our most iconic clear bags, as loved by CBS, Travel & Leisure and beyond.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_xbYWFF",
+        "text_LGtBAY"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "custom_classes": "",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 20
+      }
+    },
+    "slider_collection_WRE3iK": {
       "type": "slider-collection",
       "disabled": true,
+      "name": "Slider Collection",
       "settings": {
         "title": "",
         "heading_align": "center",
         "heading_color": "",
-        "collection": "tom-zip",
+        "heading_link": "",
+        "collection": "clear-bags",
         "max_products": 30,
+        "show_secondary_image": true,
         "image_ratio": "adapt",
         "hide_price": false,
         "hide_tag": false,
         "hide_subtitle": false,
         "hide_quick_add": false,
-        "padding_top": 20,
-        "padding_bottom": 20,
+        "slides_per_view_mobile": 2.2,
+        "slides_per_view_tablet": 2.2,
+        "slides_per_view_desktop": 4,
+        "padding_top": 30,
+        "padding_bottom": 0,
         "mobile_padding_top": 0,
         "mobile_padding_bottom": 0
+      }
+    },
+    "image_banner_GPti4e": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_jiEiQy": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Art of Leather, For Him",
+            "use_html": "",
+            "heading_size_mobile": 32,
+            "heading_size_tablet": 20,
+            "heading_size_desktop": 60
+          }
+        },
+        "text_BhhpRP": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_area_html_swap": "Exceptional leather chosen for its character. Crafted to grow richer with time.",
+            "text_style": "body",
+            "text_size_mobile": 12,
+            "text_size_tablet": 14,
+            "text_size_desktop": 14
+          }
+        }
+      },
+      "block_order": [
+        "heading_jiEiQy",
+        "text_BhhpRP"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom_classes": "",
+        "custom_id": "",
+        "title": "",
+        "title_color": "",
+        "description": "",
+        "description_color": "",
+        "heading_html_tag": "h2",
+        "video_url": "",
+        "video_height": "16-9",
+        "video_url_mobile": "",
+        "mobile_video_height": "square",
+        "image": "shopify://shop_images/06F9051B-C7C8-4FDE-B6C6-DDB3DCDE9FF8_1_1.jpg",
+        "image_2": "shopify://shop_images/06F9051B-C7C8-4FDE-B6C6-DDB3DCDE9FF8_2_1.jpg",
+        "image_link": "shopify://collections/mens-collection",
+        "image_overlay_opacity": 10,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": "light",
+        "mobile_content_alignment": "center",
+        "color_scheme_mobile": "dark",
+        "show_text_below": true,
+        "full_width": true,
+        "cta_color_scheme": "dark",
+        "custom_content_spacing": false,
+        "content_padding_top": 0,
+        "content_padding_bottom": 0,
+        "content_padding_left": 0,
+        "content_padding_right": 0,
+        "content_padding_top_mobile": 0,
+        "content_padding_bottom_mobile": 0,
+        "content_padding_left_mobile": 0,
+        "content_padding_right_mobile": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 20,
+        "custom_class": ""
+      }
+    },
+    "slider_collection_9rBzh9": {
+      "type": "slider-collection",
+      "name": "Slider Collection",
+      "settings": {
+        "title": "",
+        "heading_align": "center",
+        "heading_color": "",
+        "heading_link": "",
+        "collection": "highlands",
+        "max_products": 30,
+        "show_secondary_image": true,
+        "image_ratio": "adapt",
+        "hide_price": false,
+        "hide_tag": false,
+        "hide_subtitle": false,
+        "hide_quick_add": false,
+        "slides_per_view_mobile": 2.2,
+        "slides_per_view_tablet": 2.2,
+        "slides_per_view_desktop": 4,
+        "padding_top": 30,
+        "padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
+      }
+    },
+    "multicolumn_rzXP9G": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_kfgPdf": {
+          "type": "column",
+          "settings": {
+            "reverse_image_and_text_order": false,
+            "image": "shopify://shop_images/HAMMITT_26.4_CAMP_Olympia-Tote-Highlands-Tweed-AG_2_1_2.jpg",
+            "mobile_image": "shopify://shop_images/HAMMITT_26.4_CAMP_Olympia-Tote-Highlands-Tweed-AG_2_1_2.jpg",
+            "title": "",
+            "b_title_color": "#000",
+            "b_title_font_desktop": 20,
+            "b_title_font_mobile": 18,
+            "text": "",
+            "link_label": "",
+            "link_margin_top": 20,
+            "link": "shopify://products/olympia-tote-tote-bag-highlands-tweed-antique-gold",
+            "cta_color": "#fff",
+            "cta_column_alignment": "center",
+            "cta_bg_color": "#000",
+            "cta_font_size": 18,
+            "cta_font_size_mobile": 14,
+            "hide_arrows": false,
+            "cta_width_mobile": 120,
+            "cta_width_desktop": 174,
+            "cta_top_spacing": 5,
+            "cta_bottom_spacing": 5
+          }
+        },
+        "column_CRRfxp": {
+          "type": "column",
+          "settings": {
+            "reverse_image_and_text_order": false,
+            "image": "shopify://shop_images/HAMMITT_26.4_CAMP_Charlotte-Med-Highlands-Tweed-AG_1_1.jpg",
+            "mobile_image": "shopify://shop_images/HAMMITT_26.4_CAMP_Charlotte-Med-Highlands-Tweed-AG_1_1.jpg",
+            "title": "",
+            "b_title_color": "#000",
+            "b_title_font_desktop": 20,
+            "b_title_font_mobile": 18,
+            "text": "",
+            "link_label": "",
+            "link_margin_top": 20,
+            "link": "shopify://products/charlotte-med-shoulder-bag-highlands-tweed-antique-gold",
+            "cta_color": "#fff",
+            "cta_column_alignment": "center",
+            "cta_bg_color": "#000",
+            "cta_font_size": 18,
+            "cta_font_size_mobile": 14,
+            "hide_arrows": false,
+            "cta_width_mobile": 120,
+            "cta_width_desktop": 174,
+            "cta_top_spacing": 5,
+            "cta_bottom_spacing": 5
+          }
+        }
+      },
+      "block_order": [
+        "column_kfgPdf",
+        "column_CRRfxp"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "title_color": "",
+        "heading_size": "h1",
+        "paragraph": "",
+        "paragraph_color": "",
+        "larger_text": false,
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "image_padding": false,
+        "removed_section_padding": true,
+        "columns_desktop": 2,
+        "columns_gap": 0,
+        "row_gap": 0,
+        "mobile_columns_gap": 2,
+        "mobile_row_gap": 2,
+        "column_alignment": "center",
+        "text_position": "overlay_type",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "enable_peek": false,
+        "show_mobile_slider": true,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 10,
+        "custom_class": ""
+      }
+    },
+    "image_banner_Mh6RN6": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom_classes": "",
+        "custom_id": "",
+        "title": "",
+        "title_color": "",
+        "description": "",
+        "description_color": "",
+        "heading_html_tag": "h2",
+        "video_url": "",
+        "video_height": "16-9",
+        "video_url_mobile": "",
+        "mobile_video_height": "square",
+        "image": "shopify://shop_images/Slice_1.jpg",
+        "image_2": "shopify://shop_images/Frame_12626_1.jpg",
+        "image_link": "",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": "light",
+        "mobile_content_alignment": "center",
+        "color_scheme_mobile": "dark",
+        "show_text_below": true,
+        "full_width": true,
+        "cta_color_scheme": "dark",
+        "custom_content_spacing": true,
+        "content_padding_top": 0,
+        "content_padding_bottom": 0,
+        "content_padding_left": 0,
+        "content_padding_right": 0,
+        "content_padding_top_mobile": 0,
+        "content_padding_bottom_mobile": 0,
+        "content_padding_left_mobile": 0,
+        "content_padding_right_mobile": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "custom_class": ""
+      }
+    },
+    "rich_text_N9qh88": {
+      "type": "rich-text",
+      "blocks": {
+        "text_xYywxx": {
+          "type": "text",
+          "settings": {
+            "text": "<h4>Handwoven by Scottish islanders from pure virgin wool. Each Highlands Tweed piece is certified with the iconic Orb mark, a testament to its enduring quality and tradition.</h4>"
+          }
+        }
+      },
+      "block_order": [
+        "text_xYywxx"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "custom_classes": "",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "image_banner_bJJXgE": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom_classes": "",
+        "custom_id": "",
+        "title": "",
+        "title_color": "",
+        "description": "",
+        "description_color": "",
+        "heading_html_tag": "h2",
+        "video_url": "",
+        "video_height": "16-9",
+        "video_url_mobile": "",
+        "mobile_video_height": "square",
+        "image": "shopify://shop_images/Slice_2.jpg",
+        "image_2": "shopify://shop_images/Group_13091sdfg_1.jpg",
+        "image_link": "shopify://collections/highlands",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": "light",
+        "mobile_content_alignment": "center",
+        "color_scheme_mobile": "dark",
+        "show_text_below": true,
+        "full_width": true,
+        "cta_color_scheme": "dark",
+        "custom_content_spacing": false,
+        "content_padding_top": 0,
+        "content_padding_bottom": 0,
+        "content_padding_left": 0,
+        "content_padding_right": 0,
+        "content_padding_top_mobile": 0,
+        "content_padding_bottom_mobile": 0,
+        "content_padding_left_mobile": 0,
+        "content_padding_right_mobile": 0,
+        "padding_top": 36,
+        "padding_bottom": 40,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 20,
+        "custom_class": ""
+      }
+    },
+    "image_banner_eEdhwG": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom_classes": "",
+        "custom_id": "",
+        "title": "",
+        "title_color": "",
+        "description": "",
+        "description_color": "",
+        "heading_html_tag": "h2",
+        "video_url": "",
+        "video_height": "16-9",
+        "video_url_mobile": "",
+        "mobile_video_height": "square",
+        "image": "shopify://shop_images/Group_13087_2_1.jpg",
+        "image_2": "shopify://shop_images/Frame_12619_1.jpg",
+        "image_link": "shopify://products/lenny-scarf-highlands-tweed",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": "light",
+        "mobile_content_alignment": "center",
+        "color_scheme_mobile": "light",
+        "show_text_below": true,
+        "full_width": true,
+        "cta_color_scheme": "dark",
+        "custom_content_spacing": false,
+        "content_padding_top": 0,
+        "content_padding_bottom": 0,
+        "content_padding_left": 0,
+        "content_padding_right": 0,
+        "content_padding_top_mobile": 0,
+        "content_padding_bottom_mobile": 0,
+        "content_padding_left_mobile": 0,
+        "content_padding_right_mobile": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "custom_class": ""
+      }
+    },
+    "multicolumn_8DEpFe": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_AHymMg": {
+          "type": "column",
+          "settings": {
+            "reverse_image_and_text_order": false,
+            "image": "shopify://shop_images/Frame_12620_1.jpg",
+            "mobile_image": "shopify://shop_images/Frame_12620_1.jpg",
+            "title": "",
+            "b_title_color": "#000",
+            "b_title_font_desktop": 20,
+            "b_title_font_mobile": 18,
+            "text": "",
+            "link_label": "",
+            "link_margin_top": 20,
+            "link": "shopify://products/lenny-scarf-highlands-tweed",
+            "cta_color": "#fff",
+            "cta_column_alignment": "center",
+            "cta_bg_color": "#000",
+            "cta_font_size": 18,
+            "cta_font_size_mobile": 14,
+            "hide_arrows": false,
+            "cta_width_mobile": 120,
+            "cta_width_desktop": 174,
+            "cta_top_spacing": 5,
+            "cta_bottom_spacing": 5
+          }
+        },
+        "column_iphGgN": {
+          "type": "column",
+          "settings": {
+            "reverse_image_and_text_order": false,
+            "image": "shopify://shop_images/Frame_12621_1.jpg",
+            "mobile_image": "shopify://shop_images/Frame_12621_1.jpg",
+            "title": "",
+            "b_title_color": "#000",
+            "b_title_font_desktop": 20,
+            "b_title_font_mobile": 18,
+            "text": "",
+            "link_label": "",
+            "link_margin_top": 20,
+            "link": "shopify://products/kyle-shoulder-bag-highlands-tweed-antique-gold",
+            "cta_color": "#fff",
+            "cta_column_alignment": "center",
+            "cta_bg_color": "#000",
+            "cta_font_size": 18,
+            "cta_font_size_mobile": 14,
+            "hide_arrows": false,
+            "cta_width_mobile": 120,
+            "cta_width_desktop": 174,
+            "cta_top_spacing": 5,
+            "cta_bottom_spacing": 5
+          }
+        }
+      },
+      "block_order": [
+        "column_AHymMg",
+        "column_iphGgN"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "title_color": "",
+        "heading_size": "h1",
+        "paragraph": "",
+        "paragraph_color": "",
+        "larger_text": false,
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "image_padding": false,
+        "removed_section_padding": true,
+        "columns_desktop": 2,
+        "columns_gap": 0,
+        "row_gap": 0,
+        "mobile_columns_gap": 2,
+        "mobile_row_gap": 2,
+        "column_alignment": "center",
+        "text_position": "overlay_type",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "enable_peek": false,
+        "show_mobile_slider": true,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 10,
+        "custom_class": ""
+      }
+    },
+    "image_banner_xQazfF": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom_classes": "",
+        "custom_id": "",
+        "title": "",
+        "title_color": "",
+        "description": "",
+        "description_color": "",
+        "heading_html_tag": "h2",
+        "video_url": "",
+        "video_height": "16-9",
+        "video_url_mobile": "",
+        "mobile_video_height": "square",
+        "image": "shopify://shop_images/Group_13088_2_1.jpg",
+        "image_2": "shopify://shop_images/Group_13094_1.jpg",
+        "image_link": "shopify://products/vivienne-slim-crossbody-highlands-tweed-gold",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": "light",
+        "mobile_content_alignment": "center",
+        "color_scheme_mobile": "light",
+        "show_text_below": true,
+        "full_width": true,
+        "cta_color_scheme": "dark",
+        "custom_content_spacing": false,
+        "content_padding_top": 0,
+        "content_padding_bottom": 0,
+        "content_padding_left": 0,
+        "content_padding_right": 0,
+        "content_padding_top_mobile": 0,
+        "content_padding_bottom_mobile": 0,
+        "content_padding_left_mobile": 0,
+        "content_padding_right_mobile": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "custom_class": ""
+      }
+    },
+    "rich_text_mKBGzV": {
+      "type": "rich-text",
+      "blocks": {
+        "text_XNMTHV": {
+          "type": "text",
+          "settings": {
+            "text": "<h4>A fitting companion for a collection rooted in Scottish heritage, our four-legged friend Shiloh is a Collie, a breed with deep ties to Scotland. Known for its intelligence, loyalty, and unmistakable beauty, the Collie is as timeless as the traditions that inspired Highlands Tweed.&nbsp;<br/><br/></h4>"
+          }
+        }
+      },
+      "block_order": [
+        "text_XNMTHV"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "custom_classes": "",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 32
+      }
+    },
+    "image_banner_LwpqF8": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_64Y3GP": {
+          "type": "heading",
+          "settings": {
+            "heading": "Highlands Blue",
+            "use_html": "",
+            "heading_size_mobile": 25,
+            "heading_size_tablet": 20,
+            "heading_size_desktop": 36
+          }
+        },
+        "text_X9J4MY": {
+          "type": "text",
+          "settings": {
+            "text": "A study in Highland skies, this soft, sky-inspired blue brings a fresh perspective to the collection. Crafted in signature pebbled leather, Highlands Blue balances the heritage-rich texture of Highlands Tweed with an airy pop of color that feels both timeless and unexpected.",
+            "text_area_html_swap": "A study in Highland skies, this soft, sky-inspired blue brings a fresh perspective to the collection. Crafted in signature pebbled leather, Highlands Blue balances the heritage-rich texture of Highlands Tweed with an airy pop of color that feels both timeless and unexpected.",
+            "text_style": "body",
+            "text_size_mobile": 18,
+            "text_size_tablet": 14,
+            "text_size_desktop": 14
+          }
+        }
+      },
+      "block_order": [
+        "heading_64Y3GP",
+        "text_X9J4MY"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom_classes": "",
+        "custom_id": "",
+        "title": "",
+        "title_color": "",
+        "description": "",
+        "description_color": "",
+        "heading_html_tag": "h2",
+        "video_url": "",
+        "video_height": "16-9",
+        "video_url_mobile": "",
+        "mobile_video_height": "square",
+        "image": "shopify://shop_images/HAMMITT_26.4_CAMP_Kyle-Highlands-Tweed-AG-Kyle-Med-Highlands-Blue-AG-2_1_1.jpg",
+        "image_2": "shopify://shop_images/Frame_12618_1.jpg",
+        "image_link": "shopify://collections/highlands-blue",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-left-more",
+        "desktop_content_alignment": "center",
+        "color_scheme": "light",
+        "mobile_content_alignment": "center",
+        "color_scheme_mobile": "dark",
+        "show_text_below": true,
+        "full_width": true,
+        "cta_color_scheme": "dark",
+        "custom_content_spacing": false,
+        "content_padding_top": 0,
+        "content_padding_bottom": 0,
+        "content_padding_left": 0,
+        "content_padding_right": 0,
+        "content_padding_top_mobile": 0,
+        "content_padding_bottom_mobile": 0,
+        "content_padding_left_mobile": 0,
+        "content_padding_right_mobile": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "custom_class": ""
+      }
+    },
+    "multicolumn_iiP8Y7": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_8AqN88": {
+          "type": "column",
+          "settings": {
+            "reverse_image_and_text_order": false,
+            "image": "shopify://shop_images/HAMMITT_26.4_CAMP_Bryant-Med-Highlands-Blue-AG_1_1_1.jpg",
+            "mobile_image": "shopify://shop_images/Frame_12625.jpg",
+            "title": "",
+            "b_title_color": "#000",
+            "b_title_font_desktop": 20,
+            "b_title_font_mobile": 18,
+            "text": "",
+            "link_label": "",
+            "link_margin_top": 20,
+            "link": "shopify://products/bryant-med-satchel-highlands-blue-antique-gold",
+            "cta_color": "#fff",
+            "cta_column_alignment": "center",
+            "cta_bg_color": "#000",
+            "cta_font_size": 18,
+            "cta_font_size_mobile": 14,
+            "hide_arrows": false,
+            "cta_width_mobile": 120,
+            "cta_width_desktop": 174,
+            "cta_top_spacing": 5,
+            "cta_bottom_spacing": 5
+          }
+        },
+        "column_A8CFmE": {
+          "type": "column",
+          "settings": {
+            "reverse_image_and_text_order": false,
+            "image": "shopify://shop_images/HAMMITT_26.4_CAMP_Kyle-Med-Highlands-Blue-AG-Bryant-Med-Highlands-Blue-AG_2_1_1.jpg",
+            "mobile_image": "shopify://shop_images/HAMMITT_26.4_CAMP_Kyle-Med-Highlands-Blue-AG-Bryant-Med-Highlands-Blue-AG_2_1_1.jpg",
+            "title": "",
+            "b_title_color": "#000",
+            "b_title_font_desktop": 20,
+            "b_title_font_mobile": 18,
+            "text": "",
+            "link_label": "",
+            "link_margin_top": 20,
+            "link": "shopify://products/kyle-med-shoulder-bag-highlands-blue-antique-gold",
+            "cta_color": "#fff",
+            "cta_column_alignment": "center",
+            "cta_bg_color": "#000",
+            "cta_font_size": 18,
+            "cta_font_size_mobile": 14,
+            "hide_arrows": false,
+            "cta_width_mobile": 120,
+            "cta_width_desktop": 174,
+            "cta_top_spacing": 5,
+            "cta_bottom_spacing": 5
+          }
+        }
+      },
+      "block_order": [
+        "column_8AqN88",
+        "column_A8CFmE"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "title_color": "",
+        "heading_size": "h1",
+        "paragraph": "",
+        "paragraph_color": "",
+        "larger_text": false,
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "image_padding": false,
+        "removed_section_padding": true,
+        "columns_desktop": 2,
+        "columns_gap": 0,
+        "row_gap": 0,
+        "mobile_columns_gap": 2,
+        "mobile_row_gap": 2,
+        "column_alignment": "center",
+        "text_position": "overlay_type",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "enable_peek": false,
+        "show_mobile_slider": true,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 10,
+        "custom_class": ""
+      }
+    },
+    "slider_collection_t6pKNP": {
+      "type": "slider-collection",
+      "name": "Slider Collection",
+      "settings": {
+        "title": "",
+        "heading_align": "center",
+        "heading_color": "",
+        "heading_link": "",
+        "collection": "highlands-blue",
+        "max_products": 5,
+        "show_secondary_image": true,
+        "image_ratio": "adapt",
+        "hide_price": false,
+        "hide_tag": false,
+        "hide_subtitle": false,
+        "hide_quick_add": false,
+        "slides_per_view_mobile": 2.2,
+        "slides_per_view_tablet": 2.2,
+        "slides_per_view_desktop": 4,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "mobile_padding_top": 36,
+        "mobile_padding_bottom": 36
       }
     }
   },
   "order": [
     "rich_text_TVxR8H",
     "main",
-    "slider_collection_w9UPnP"
+    "image_banner_3gmnXq",
+    "rich_text_b8NrXi",
+    "slider_collection_WRE3iK",
+    "image_banner_GPti4e",
+    "slider_collection_9rBzh9",
+    "multicolumn_rzXP9G",
+    "image_banner_Mh6RN6",
+    "rich_text_N9qh88",
+    "image_banner_bJJXgE",
+    "image_banner_eEdhwG",
+    "multicolumn_8DEpFe",
+    "image_banner_xQazfF",
+    "rich_text_mKBGzV",
+    "image_banner_LwpqF8",
+    "multicolumn_iiP8Y7",
+    "slider_collection_t6pKNP"
   ]
 }
