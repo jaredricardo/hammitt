@@ -47,6 +47,7 @@
         "text_Xbkw3n",
         "buttons_r3KUCA"
       ],
+      "disabled": true,
       "name": "Hero banner",
       "settings": {
         "custom_classes": "",
@@ -260,7 +261,7 @@
         "heading_8FJW6Y": {
           "type": "heading",
           "settings": {
-            "heading": "Put a Bow on It",
+            "heading": "Spotted: Your New Obsession",
             "use_html": "",
             "heading_size_mobile": 27,
             "heading_size_tablet": 50,
@@ -270,7 +271,7 @@
         "text_EEMAmi": {
           "type": "text",
           "settings": {
-            "text": "A little something extra for today only. Until we run out, we’re pairing our iconic Kyle Med in Black/Brushed Gold  with a special finishing touch: a bow, automatically added to your cart.",
+            "text": "Add a touch of unexpected attitude to every outfit with Opulent Fur.",
             "text_area_html_swap": "",
             "text_style": "body",
             "text_size_mobile": 12,
@@ -282,7 +283,7 @@
           "type": "buttons",
           "settings": {
             "button_label_1": "Shop Now",
-            "button_link_1": "shopify://products/kyle-med-shoulder-bag-black-brushed-gold-red-zip",
+            "button_link_1": "shopify://collections/opulent-fur",
             "button_style_secondary_1": false
           }
         }
@@ -292,8 +293,7 @@
         "text_EEMAmi",
         "buttons_RAkHif"
       ],
-      "disabled": true,
-      "name": "Cyber Monday GWP",
+      "name": "Opulent Fur",
       "settings": {
         "custom_classes": "",
         "custom_id": "",
@@ -306,12 +306,12 @@
         "video_height": "16-9",
         "video_url_mobile": "",
         "mobile_video_height": "square",
-        "image": "shopify://shop_images/26.4_EDT_Gift-Guide-5_0901-bgextended-2x.jpg",
-        "image_2": "shopify://shop_images/26.4_EDT_Gift-Guide-5_0901-2x.jpg",
-        "image_link": "shopify://products/kyle-med-shoulder-bag-black-brushed-gold-red-zip",
+        "image": "shopify://shop_images/IMG_5807-desktop.jpg",
+        "image_2": "shopify://shop_images/mob-HAMMITT_26.4_CAMP_Vivienne-Slim-Opulent-Fur_00039-4.jpg",
+        "image_link": "shopify://collections/opulent-fur",
         "image_overlay_opacity": 10,
         "image_height": "adapt",
-        "desktop_content_position": "middle-right",
+        "desktop_content_position": "middle-left",
         "desktop_content_alignment": "center",
         "color_scheme": "light",
         "mobile_content_alignment": "center",
@@ -453,6 +453,23 @@
     "home_hero_section_qhL9Xk": {
       "type": "home-hero-section",
       "blocks": {
+        "image_carousel_item_DgWQNm": {
+          "type": "image-carousel-item",
+          "settings": {
+            "image": "shopify://shop_images/26.4_EDT_Kyle-Golden-Armour_0598-2.jpg",
+            "eyebrow": "",
+            "title": "Golden Armour",
+            "subcopy": "Bold, radiant, and effortlessly glamorous, this collection is made to shine from every angle.",
+            "button_text": "Shop Golden Armour",
+            "collection_url": "golden-armour",
+            "enable_image_as_link_out": true,
+            "max_products": 5,
+            "hide_price": false,
+            "hide_tag": false,
+            "hide_subtitle": false,
+            "hide_quick_add": false
+          }
+        },
         "image_carousel_item_XYiByx": {
           "type": "image-carousel-item",
           "settings": {
@@ -581,6 +598,7 @@
         "image_carousel_item_tG7tFW": {
           "type": "image-carousel-item",
           "name": "Highlands",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/HAMMITT_26.4_CAMP_Olympia-Tote-Mini-Highlands-Tweed-AG_2.jpg",
             "eyebrow": "Scotland's Finest",
@@ -617,6 +635,7 @@
         }
       },
       "block_order": [
+        "image_carousel_item_DgWQNm",
         "image_carousel_item_XYiByx",
         "image_carousel_item_xfY8wg",
         "image_carousel_item_cpXRTe",
