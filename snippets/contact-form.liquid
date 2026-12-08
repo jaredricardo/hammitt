@@ -79,6 +79,10 @@
         </textarea>
         <label class="form__label field__label" for="ContactForm-body">{{ 'templates.contact.form.comment' | t }}</label>
       </div>
+      <div class="sms-consent" style="display:flex;gap:10px;align-items:flex-start;margin:16px 0;">
+        <input type="checkbox" id="ContactForm-sms" name="contact[SMS Consent]" value="Yes" style="margin-top:4px;">
+        <label for="ContactForm-sms" style="font-size:13px;line-height:1.5;">By checking this box, I agree to receive SMS messages about Customer Care from Hammitt at the phone number provided above. This may include appointment reminders, follow-up messages, confirmation of submission, and transactional updates. The SMS frequency may vary. Data rates may apply. Text HELP to 1-833-426-6488 for assistance. Reply STOP to opt out of receiving SMS messages. Please review our <a href="/pages/privacy-policy">Privacy Policy</a>, including our <a href="/pages/privacy-policy#sms-terms">SMS Terms of Service</a>.</label>
+      </div>
       <div class="contact__button" style="text-align:{{ section.settings.button_position }}">
         <button type="submit" class="button" >
           {{ 'templates.contact.form.send' | t }}
