@@ -1089,11 +1089,19 @@ template-{{ template.name -}}
             "store_lat":  33.615898,
             "store_lng": -117.874847,
             "store_link": "/pages/newport-beach"
+          },
+          "carmel": {
+            "store_name": "Carmel",
+            "store_lat":  36.5548884,
+            "store_lng": -121.9207751,
+            "store_link": "/pages/carmel"
           }
         }
 
         window.addEventListener('DOMContentLoaded', async () => {
           const IPWHOIS_KEY = 'zN7xj7k2xvxgGIMk'
+
+          console.log('??????')
 
           function getDistanceKm(lat1, lng1, lat2, lng2) {
             const R = 6371
@@ -1106,8 +1114,12 @@ template-{{ template.name -}}
           }
 
           function applyNearestStore(locationData) {
+            console.log('???????')
+
             const userLat = locationData.latitude
             const userLng = locationData.longitude
+            console.log(userLat)
+            console.log(userLng)
             if (!userLat || !userLng) return
 
             // ~5000 km covers all of Canada + Mexico; anything farther (Europe, Asia) is ignored
@@ -1151,7 +1163,7 @@ template-{{ template.name -}}
           // API once per CACHE_TTL_MS window instead of once per browser session/tab - this is what was
           // blowing through the monthly request quota.
           const CACHE_KEY = 'ipwhois_data'
-          const CACHE_TTL_MS = 7 * 24 * 60 * 60 * 1000 // 7 days
+          const CACHE_TTL_MS = 24 * 60 * 60 * 1000 // 24 hours
           const FAILURE_BACKOFF_MS = 60 * 60 * 1000 // 1 hour - avoid hammering the API again shortly after a failed/rate-limited attempt
 
           let cachedEntry = null
