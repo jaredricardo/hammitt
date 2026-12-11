@@ -133,6 +133,15 @@
       "announcement-bar": {
         "type": "announcement-bar",
         "blocks": {
+          "announcement_MN6ka3": {
+            "type": "announcement",
+            "settings": {
+              "text": "<p>Free Gift Wrap | Cart: Gifting Options to Add</p>",
+              "text_color": "#ffffff",
+              "background_color": "#000000",
+              "link": "shopify://collections/gifts"
+            }
+          },
           "announcement_EaDDNq": {
             "type": "announcement",
             "settings": {
@@ -192,6 +201,7 @@
           }
         },
         "block_order": [
+          "announcement_MN6ka3",
           "announcement_EaDDNq",
           "announcement_w4ErHD",
           "announcement_gtphpC",
