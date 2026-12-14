@@ -1332,6 +1332,7 @@
                             <button
                               type="submit"
                               name="add"
+                              {% if product.type == 'Gift Card' %}style="display: none;"{% endif %}
                               class="product-form__submit button button--full-width {% if block.settings.show_dynamic_checkout and product.selling_plan_groups == empty %}button--secondary{% else %}button--primary{% endif %}">
                                 <span>
                                   {%- if product.selected_or_first_available_variant.available -%}
@@ -1387,6 +1388,12 @@
                           {% comment %} Rise.ai "Send as a Gift" placeholder - Rise reveals it once its script loads {% endcomment %}
                           {% if product.type == 'Gift Card' %}
                             <div style="display:none" class="gwbutton GiftWizard-gift-button button button--full-width button--primary">Send as a Gift</div>
+                            {% if product.selected_or_first_available_variant.available %}
+                              <div class="rise-gift-loading button button--full-width button--primary" role="status">
+                                <span class="visually-hidden">{{ 'accessibility.loading' | t }}</span>
+                                {% render 'icon-spinner' %}
+                              </div>
+                            {% endif %}
                           {% endif %}
 
                         </div>
@@ -1588,6 +1595,25 @@
     text-transform: uppercase;
     margin-top: 1rem;
     cursor: pointer;
+  }
+
+  .product-form__buttons .rise-gift-loading {
+    display: none;
+    margin-top: 1rem;
+    pointer-events: none;
+  }
+
+  .product-form__buttons .gwbutton[style*="display:none"] + .rise-gift-loading,
+  .product-form__buttons .gwbutton[style*="display: none"] + .rise-gift-loading {
+    display: flex;
+  }
+
+  .rise-gift-loading .loading-overlay__spinner {
+    width: 1.8rem;
+  }
+
+  .rise-gift-loading .path {
+    stroke: #fff;
   }
 </style>
 {% endif %}
