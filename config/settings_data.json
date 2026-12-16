@@ -133,6 +133,15 @@
       "announcement-bar": {
         "type": "announcement-bar",
         "blocks": {
+          "announcement_iG7Bb3": {
+            "type": "announcement",
+            "settings": {
+              "text": "<p>Free Rush Shipping on Orders $300+</p>",
+              "text_color": "#ffffff",
+              "background_color": "#000000",
+              "link": "shopify://collections/bestsellers"
+            }
+          },
           "announcement_MN6ka3": {
             "type": "announcement",
             "disabled": true,
@@ -202,6 +211,7 @@
           }
         },
         "block_order": [
+          "announcement_iG7Bb3",
           "announcement_MN6ka3",
           "announcement_EaDDNq",
           "announcement_w4ErHD",
