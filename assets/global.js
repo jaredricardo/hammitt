@@ -2464,6 +2464,42 @@ class ReadMoreDescription extends HTMLElement {
 }
 customElements.define('read-more-description', ReadMoreDescription);
 
+class PdpColorwayOptions extends HTMLElement {
+  connectedCallback() {
+    this.scrollFrame = requestAnimationFrame(() => {
+      this.activeSwatch = this.querySelector('.custom-variant-list:not(.swiper) .current-swatch');
+      if (!this.activeSwatch) return;
+
+      this.swatchList = this.activeSwatch.closest('.custom-variant-list');
+      this.resizeObserver = new ResizeObserver(() => this.revealActiveSwatch());
+      this.resizeObserver.observe(this.swatchList);
+      this.resizeObserver.observe(this.activeSwatch);
+      this.revealActiveSwatch();
+    });
+  }
+
+  disconnectedCallback() {
+    cancelAnimationFrame(this.scrollFrame);
+    if (this.resizeObserver) this.resizeObserver.disconnect();
+  }
+
+  revealActiveSwatch() {
+    if (!this.swatchList.clientWidth) return;
+
+    const listBounds = this.swatchList.getBoundingClientRect();
+    const swatchBounds = this.activeSwatch.getBoundingClientRect();
+    const visibleLeft = listBounds.left + this.swatchList.clientLeft;
+    const containerCenter = visibleLeft + this.swatchList.clientWidth / 2;
+    const swatchCenter = (swatchBounds.left + swatchBounds.right) / 2;
+    const targetScrollLeft = this.swatchList.scrollLeft + swatchCenter - containerCenter;
+    const maxScrollLeft = Math.max(0, this.swatchList.scrollWidth - this.swatchList.clientWidth);
+
+    this.swatchList.scrollLeft = Math.max(0, Math.min(targetScrollLeft, maxScrollLeft));
+  }
+}
+
+customElements.define('pdp-colorway-options', PdpColorwayOptions);
+
 class PdpExploreMoreColorways extends HTMLElement {
   static expandedBodyClass = 'pdp-colorway-options-expanded';
 

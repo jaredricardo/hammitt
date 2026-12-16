@@ -1332,6 +1332,7 @@
                             <button
                               type="submit"
                               name="add"
+                              {% if product.type == 'Gift Card' %}style="display: none;"{% endif %}
                               class="product-form__submit button button--full-width {% if block.settings.show_dynamic_checkout and product.selling_plan_groups == empty %}button--secondary{% else %}button--primary{% endif %}">
                                 <span>
                                   {%- if product.selected_or_first_available_variant.available -%}
@@ -1384,9 +1385,15 @@
                             {{ form | payment_button }}
                           {%- endif -%}
 
-                          {% comment %} 6076389327032: rise-ai-giftcard {% endcomment %}
-                          {% if product.id == 6076389327032  %}
-                            <button class="GiftWizard-gift-button product-form__submit button button--full-width button--primary gwbutton">Send as a Gift</button>
+                          {% comment %} Rise.ai "Send as a Gift" placeholder - Rise reveals it once its script loads {% endcomment %}
+                          {% if product.type == 'Gift Card' %}
+                            <div style="display:none" class="gwbutton GiftWizard-gift-button button button--full-width button--primary">Send as a Gift</div>
+                            {% if product.selected_or_first_available_variant.available %}
+                              <div class="rise-gift-loading button button--full-width button--primary" role="status">
+                                <span class="visually-hidden">{{ 'accessibility.loading' | t }}</span>
+                                {% render 'icon-spinner' %}
+                              </div>
+                            {% endif %}
                           {% endif %}
 
                         </div>
@@ -1537,9 +1544,78 @@
   </style>
 {% endif %}
 
-{% comment %} 6076389327032: rise-ai-giftcard {% endcomment %}
-{% if product.id == 6076389327032  %}
-<script src="https://str.rise-ai.com/?shop=hammitt.myshopify.com"></script>
+{% if product.type == 'Gift Card' %}
+<script>
+  (() => {
+    // Shopify already loads Rise. Configure that instance instead of loading a second one.
+    const configureRise = () => {
+      if (!window.Rise?.settings) return;
+      window.Rise.settings.should_poll_for_shopify_cart = true;
+      window.Rise.settings.should_get_line_item_by_product_id = true;
+    };
+    configureRise();
+    document.addEventListener('load', (event) => {
+      if (event.target instanceof HTMLScriptElement && event.target.src.startsWith('https://str.rise-ai.com/')) {
+        configureRise();
+      }
+    }, true);
+
+    let wasOpen = document.body.classList.contains('Rise-popup-opened');
+    new MutationObserver(async () => {
+      const isOpen = document.body.classList.contains('Rise-popup-opened');
+      const closed = wasOpen && !isOpen;
+      wasOpen = isOpen;
+      if (!closed) return;
+
+      document.body.classList.add('rise-cart-refreshing');
+      try {
+        const response = await fetch(window.Shopify.routes.root + 'cart?sections=header,cart-icon-bubble', {
+          cache: 'no-store'
+        });
+        if (!response.ok) throw new Error('Unable to refresh the Rise gift card cart');
+        const sections = await response.json();
+        if (!sections.header || !sections['cart-icon-bubble']) throw new Error('Missing cart sections');
+        cartUpdate({ sections });
+      } catch (error) {
+        console.error('Rise gift card cart refresh failed:', error);
+        document.querySelector('product-form').handleErrorMessage(window.cartStrings.error);
+      } finally {
+        document.body.classList.remove('rise-cart-refreshing');
+      }
+    }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  })();
+</script>
+<style>
+  .Rise-popup-opened #Details-cart-drawer-container,
+  .rise-cart-refreshing #Details-cart-drawer-container {
+    visibility: hidden;
+  }
+
+  .product-form__buttons .gwbutton {
+    text-transform: uppercase;
+    margin-top: 1rem;
+    cursor: pointer;
+  }
+
+  .product-form__buttons .rise-gift-loading {
+    display: none;
+    margin-top: 1rem;
+    pointer-events: none;
+  }
+
+  .product-form__buttons .gwbutton[style*="display:none"] + .rise-gift-loading,
+  .product-form__buttons .gwbutton[style*="display: none"] + .rise-gift-loading {
+    display: flex;
+  }
+
+  .rise-gift-loading .loading-overlay__spinner {
+    width: 1.8rem;
+  }
+
+  .rise-gift-loading .path {
+    stroke: #fff;
+  }
+</style>
 {% endif %}
 
 <script>
