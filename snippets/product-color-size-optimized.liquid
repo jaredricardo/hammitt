@@ -1,4 +1,8 @@
 <style>
+  pdp-colorway-options {
+    display: block;
+  }
+
     /* Scroll test winner CSS */
 
   .pdp-hero-section .pdp-info-col .custom-variant-options ul:not(.swiper) {
@@ -121,7 +125,7 @@
   {% assign drawer_categories_html = '' %}
   {% assign drawer_swatch_groups_html = '' %}
 
-  <div class="product-colors color_group color_group_block custom-variant-options colorway-optimized">
+  <pdp-colorway-options class="product-colors color_group color_group_block custom-variant-options colorway-optimized">
     {% comment %} color products {% endcomment %}
     <div class="variant-picker-group-wrapper group-more-colors{% if initial_variant_group == 'more-colors' %} initial-active{% endif %}" data-variant-group="more-colors">
       <div class="custom-variant-title">
@@ -1357,5 +1361,5 @@
         "variant-data": {{ colorway_collection | json }}
       }
     </script>
-  </div>
+  </pdp-colorway-options>
 {% endif %}
