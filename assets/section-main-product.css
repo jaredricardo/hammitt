@@ -84,7 +84,7 @@
 
   
   .product__info-wrapper {
-    padding-left: 4.9rem;
+    padding-left: 5%;
     padding-right: 3rem;
   }
 
@@ -104,6 +104,20 @@
   .product--small:not(.product--no-media) .product__media-wrapper {
     max-width: 46.428%;
     width: calc(46.428% - var(--grid-desktop-horizontal-spacing) / 2);
+  }
+
+  /* Cap the gallery width so a full 4:5 image fits in the viewport on shorter (laptop) screens.
+     130px ≈ announcement bar + header + breadcrumbs + a little breathing room. */
+  .pdp-hero-section .product--medium.product--stacked:not(.product--no-media) {
+    --pdp-media-width: clamp(36%, calc((100vh - 130px) * 0.8), 53.572%);
+  }
+  .pdp-hero-section .product--medium.product--stacked:not(.product--no-media) .product__media-wrapper {
+    max-width: var(--pdp-media-width);
+    width: calc(var(--pdp-media-width) - var(--grid-desktop-horizontal-spacing) / 2);
+  }
+  .pdp-hero-section .product--medium.product--stacked:not(.product--no-media) .product__info-wrapper {
+    max-width: calc(100% - var(--pdp-media-width));
+    width: calc(100% - var(--pdp-media-width) - var(--grid-desktop-horizontal-spacing) / 2);
   }
 }
 
@@ -1508,7 +1522,7 @@ input.iStock-notify-btn {
     border: 1px solid #dfdfdf !important;
 }
 
-.pdp-hero-section .pdp-hero-wrap{padding-left:20px;padding-right:20px;}
+.pdp-hero-section .pdp-hero-wrap{padding-left:5%;padding-right:5%;}
 .pdp-hero-section .pdp-info-col p.pdp_color{font-size:13px;line-height:1.385;margin-bottom:10px;display:none;}
 .pdp-hero-section .pdp-info-col .product__title{font-size:42px;line-height:1;margin:0px;font-weight:500; text-transform:capitalize;}
 .pdp-hero-section .pdp-info-col .product__title .seo-tag{font-size:13px;line-height:1.385;margin-bottom:10px;color:#000;}
