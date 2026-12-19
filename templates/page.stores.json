@@ -176,8 +176,20 @@
     "store_events_new_nyqkLU": {
       "type": "store-events-new",
       "blocks": {
+        "event_94AR9d": {
+          "type": "event",
+          "settings": {
+            "image": "shopify://shop_images/gift_wrap_4x5_event_LP_assets_2.png",
+            "event_name": "Bubbles & Bows",
+            "date": "December 18 - 20, 2026",
+            "time": "",
+            "event_tags": "Carmel,Newport Beach,Scottsdale,Chicago,Manhattan Beach,La Jolla",
+            "description": "Enjoy champagne while you shop, plus complimentary gift wrapping for the perfect finishing touch."
+          }
+        },
         "event_3UtUq8": {
           "type": "event",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Two_whiskey_glasses_resting_a8f7b9d1_Nano_Banana_2.png",
             "event_name": "Whiskey Tasting",
@@ -189,6 +201,7 @@
         },
         "event_X9EhzV": {
           "type": "event",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Two_whiskey_glasses_resting_a8f7b9d1_Nano_Banana_2.png",
             "event_name": "Whiskey Tasting",
@@ -196,17 +209,6 @@
             "time": "4PM - 6PM",
             "event_tags": "Carmel",
             "description": "Join us for an evening celebrating the launch of our new Men’s Collection, designed for the modern man on the go. Enjoy a complimentary whiskey tasting as you explore the collection, and find something for everyone else on your list while you’re here."
-          }
-        },
-        "event_94AR9d": {
-          "type": "event",
-          "settings": {
-            "image": "shopify://shop_images/gift_wrap_4x5_event_LP_assets_2.png",
-            "event_name": "Bubbles & Bows",
-            "date": "December 18 - 20, 2026",
-            "time": "",
-            "event_tags": "Carmel,Newport Beach,Scottsdale,Chicago,Manhattan Beach,La Jolla",
-            "description": "Enjoy champagne while you shop, plus complimentary gift wrapping to make your holiday gifts extra special."
           }
         },
         "event_e89qkq": {
@@ -499,9 +501,9 @@
         }
       },
       "block_order": [
+        "event_94AR9d",
         "event_3UtUq8",
         "event_X9EhzV",
-        "event_94AR9d",
         "event_e89qkq",
         "event_8mrcq7",
         "event_nLefb3",
