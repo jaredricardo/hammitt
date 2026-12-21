@@ -176,17 +176,6 @@
     "store_events_new_nyqkLU": {
       "type": "store-events-new",
       "blocks": {
-        "event_94AR9d": {
-          "type": "event",
-          "settings": {
-            "image": "shopify://shop_images/gift_wrap_4x5_event_LP_assets_2.png",
-            "event_name": "Bubbles & Bows",
-            "date": "December 18 - 20, 2026",
-            "time": "",
-            "event_tags": "Carmel,Newport Beach,Scottsdale,Chicago,Manhattan Beach,La Jolla",
-            "description": "Enjoy champagne while you shop, plus complimentary gift wrapping for the perfect finishing touch."
-          }
-        },
         "event_K7eRVt": {
           "type": "event",
           "settings": {
@@ -196,6 +185,18 @@
             "time": "9 AM - 12 PM",
             "event_tags": "Manhattan Beach",
             "description": "Enjoy complimentary coffee, matcha, and donuts while you shop for last-minute holiday gifts."
+          }
+        },
+        "event_94AR9d": {
+          "type": "event",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/gift_wrap_4x5_event_LP_assets_2.png",
+            "event_name": "Bubbles & Bows",
+            "date": "December 18 - 20, 2026",
+            "time": "",
+            "event_tags": "Carmel,Newport Beach,Scottsdale,Chicago,Manhattan Beach,La Jolla",
+            "description": "Enjoy champagne while you shop, plus complimentary gift wrapping for the perfect finishing touch."
           }
         },
         "event_3UtUq8": {
@@ -500,8 +501,8 @@
         }
       },
       "block_order": [
-        "event_94AR9d",
         "event_K7eRVt",
+        "event_94AR9d",
         "event_3UtUq8",
         "event_X9EhzV",
         "event_e89qkq",
