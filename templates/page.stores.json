@@ -176,8 +176,32 @@
     "store_events_new_nyqkLU": {
       "type": "store-events-new",
       "blocks": {
+        "event_e89qkq": {
+          "type": "event",
+          "settings": {
+            "image": "shopify://shop_images/Hammitt_Happy_Hour-_1_1.jpg",
+            "event_name": "New Year's Sip & Shop",
+            "date": "January 2, 2027",
+            "time": "",
+            "event_tags": "Carmel,Newport Beach,Scottsdale,Chicago,Manhattan Beach,La Jolla",
+            "description": "Ring in the New Year with champagne while you shop new arrivals and exclusive finds."
+          }
+        },
+        "event_b9Gmta": {
+          "type": "event",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Hammitt_Happy_Hour-_1_1.jpg",
+            "event_name": "Happy Hour at Hammitt",
+            "date": "December 18, 2026",
+            "time": "3PM - 6PM",
+            "event_tags": "Carmel,Newport Beach,Scottsdale,Chicago,Manhattan Beach,La Jolla",
+            "description": "Join us every Friday this month for Happy Hour at Hammitt—an evening especially for sipping and shopping new arrivals, alongside exclusive finds."
+          }
+        },
         "event_K7eRVt": {
           "type": "event",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Gingerbread_Cookie_and_Iced_Coffee.png",
             "event_name": "Holiday Sips & Sweets",
@@ -189,6 +213,7 @@
         },
         "event_khPNq9": {
           "type": "event",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/permanent_jewelry.png",
             "event_name": "Permanent Jewelry",
@@ -232,18 +257,6 @@
             "time": "4PM - 6PM",
             "event_tags": "Carmel",
             "description": "Join us for an evening celebrating the launch of our new Men’s Collection, designed for the modern man on the go. Enjoy a complimentary whiskey tasting as you explore the collection, and find something for everyone else on your list while you’re here."
-          }
-        },
-        "event_e89qkq": {
-          "type": "event",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Hammitt_Happy_Hour-_1_1.jpg",
-            "event_name": "Happy Hour at Hammitt",
-            "date": "December 18, 2026",
-            "time": "3PM - 6PM",
-            "event_tags": "Carmel,Newport Beach,Scottsdale,Chicago,Manhattan Beach,La Jolla",
-            "description": "Join us every Friday this month for Happy Hour at Hammitt—an evening especially for sipping and shopping new arrivals, alongside exclusive finds."
           }
         },
         "event_8mrcq7": {
@@ -500,12 +513,13 @@
         }
       },
       "block_order": [
+        "event_e89qkq",
+        "event_b9Gmta",
         "event_K7eRVt",
         "event_khPNq9",
         "event_94AR9d",
         "event_3UtUq8",
         "event_X9EhzV",
-        "event_e89qkq",
         "event_8mrcq7",
         "event_nLefb3",
         "event_dWipLa",
